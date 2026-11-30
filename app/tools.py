@@ -139,7 +139,8 @@ def make_quiz(lecture: int) -> str:
     """
     terms = [t for t in load_glossary() if t["lecture"] == lecture]
     if not terms:
-        return f"There are no glossary terms for lecture {lecture}."
+        lectures = sorted({t["lecture"] for t in load_glossary()})
+        return f"Lecture {lecture} has no glossary terms. Choose one of these lectures: {', '.join(map(str, lectures))}."
     term = random.choice(terms)
     return json.dumps(
         {"question": f"What does '{term['term']}' mean?", "answer": term["definition"]},

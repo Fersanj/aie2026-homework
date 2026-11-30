@@ -1,0 +1,18 @@
+[server] glossary: コマンドで起動（uv run python -m app.mcp_server）
+[server] fetch: コマンドで起動（uvx mcp-server-fetch==2026.11.11 --no-readability-js）
+[server] aws: URL に接続（https://knowledge-mcp.global.api.aws）
+[model] gemini-3.5-flash-lite
+[tools] MCP サーバー（app/mcp_servers.json）
+Amazon S3のバージョニングとは、1つのバケット内で同じオブジェクトの複数のバリアント（世代）を保持し、すべてのバージョンの保存・取得・復元を可能にする機能です。
+誤った削除や上書きなどによるデータの損失から、簡単に復旧できるようにするために使用されます。
+
+（※今回の質問内容に関連する講座の用語集には該当する項目はありませんでした。）
+
+--- trace ---
+[tool call]   aws_aws___search_documentation({'topics': ['general'], 'search_phrase': 'Amazon S3 バージョニング 概要'})
+[tool return] aws_aws___search_documentation -> {'content': {'result': [{'rank_order': 1, 'title': 'querying-aws-s3', 'skill_description': 'Queries S3 object metadata, …
+[tool call]   aws_aws___search_documentation({'topics': ['general'], 'search_phrase': 'Using versioning in S3 buckets overview'})
+[tool return] aws_aws___search_documentation -> {'content': {'result': [{'rank_order': 1, 'title': 'What is Amazon S3?', 'context': '### S3 Versioning\n\nYou can use S3…
+[tool call]   glossary_search_glossary({'query': 'S3'})
+[tool return] glossary_search_glossary -> 用語集に「S3」は見つかりませんでした。…
+[usage] 入力 15,959 tokens / 出力 176 tokens / モデル応答 4 回

@@ -7,6 +7,7 @@
 | [03](lectures/03/answer.md) | AI agent — Implementation level (`save_learning_log` with approval) |
 | [04](lectures/04/answer.md) | Evaluation and LLM-as-a-Judge — Basic level (changed the judge model) |
 | [05](lectures/05/answer.md) | RAG over the lecture materials — Basic level (changed RAG_TOP_K from 5 to 2) |
+| [06](lectures/06/answer.md) | MCP servers — Implementation level (make_quiz published over MCP, return vs raise) |
 
 Files for lecture 02:
 - `lectures/02/answer.md` – assignment write-up (level, data changes, results, reflection)
