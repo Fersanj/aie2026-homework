@@ -1,0 +1,1 @@
+バケット simplechat-tfstate-<ACCOUNT_ID>-us-east-1 を削除しました。
