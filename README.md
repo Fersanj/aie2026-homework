@@ -8,6 +8,7 @@
 | [04](lectures/04/answer.md) | Evaluation and LLM-as-a-Judge — Basic level (changed the judge model) |
 | [05](lectures/05/answer.md) | RAG over the lecture materials — Basic level (changed RAG_TOP_K from 5 to 2) |
 | [06](lectures/06/answer.md) | MCP servers — Implementation level (make_quiz published over MCP, return vs raise) |
+| [07](lectures/07/answer.md) | Deploy to AWS — Implementation level (Bedrock chat with Terraform, model change and rollback) |
 | [08](lectures/08/answer.md) | Quality gate and MLflow runs — Implementation level (cited pages must be retrieved) |
 
 Files for lecture 02:

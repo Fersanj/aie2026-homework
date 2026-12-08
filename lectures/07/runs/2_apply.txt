@@ -1,0 +1,2 @@
+Apply complete! Resources: 36 added, 0 changed, 0 destroyed.
+EE1WRM21GR749
