@@ -10,6 +10,7 @@
 | [06](lectures/06/answer.md) | MCP servers — Implementation level (make_quiz published over MCP, return vs raise) |
 | [07](lectures/07/answer.md) | Deploy to AWS — Implementation level (Bedrock chat with Terraform, model change and rollback) |
 | [08](lectures/08/answer.md) | Quality gate and MLflow runs — Implementation level (cited pages must be retrieved) |
+| [09](lectures/09/answer.md) | Error analysis of Quri — Basic level (12 questions, ○7 △3 ×2, failures classified) |
 
 Files for lecture 02:
 - `lectures/02/answer.md` – assignment write-up (level, data changes, results, reflection)
